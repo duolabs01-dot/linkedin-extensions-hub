@@ -1,0 +1,12 @@
+{
+  "name": "mandla-product-hub",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "node scripts/validate-site.mjs"
+  },
+  "devDependencies": {
+    "serve": "^14.2.5"
+  }
+}

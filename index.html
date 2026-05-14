@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mandla Product Hub</title>
+    <meta
+      name="description"
+      content="A public product hub for Mandlenkosi Ngwenya's shipped, active, and planned products."
+    />
+    <meta property="og:title" content="Mandla Product Hub" />
+    <meta
+      property="og:description"
+      content="Browse live products, GitHub repositories, Vercel deployments, and future product bets."
+    />
+    <meta name="theme-color" content="#111111" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span>MH</span>
+        <strong>Mandla Product Hub</strong>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#products">Products</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#status">Status</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">A product shelf for everything built, shipped, or becoming real.</p>
+          <h1>One place to check the actual products.</h1>
+          <p>
+            Live deployments, GitHub links, product status, and next actions across the current
+            product ecosystem: civic SaaS, property operations, AI memory, discovery, sales tooling,
+            and the ProfilePilot LinkedIn extension roadmap.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Browse products</a>
+            <a class="button" href="#roadmap">View roadmap</a>
+          </div>
+        </div>
+        <aside class="hero-console">
+          <div class="console-header">
+            <span></span><span></span><span></span>
+            <strong>Product registry</strong>
+          </div>
+          <div id="heroStats" class="stat-grid"></div>
+        </aside>
+      </section>
+
+      <section class="section" id="products">
+        <div class="section-heading">
+          <p class="eyebrow">Product registry</p>
+          <h2>Current products</h2>
+          <p>Open the live product, inspect the repo, or read what each one is for.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Product filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="live">Live</button>
+          <button class="filter" data-filter="active">Active</button>
+          <button class="filter" data-filter="planned">Planned</button>
+          <button class="filter" data-filter="needs-attention">Needs attention</button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="section roadmap-section" id="roadmap">
+        <div class="section-heading">
+          <p class="eyebrow">Roadmap</p>
+          <h2>What gets built next</h2>
+          <p>
+            The next major product arc is ProfilePilot: one LinkedIn AI engine that becomes a
+            suite over time.
+          </p>
+        </div>
+        <div class="roadmap-grid" id="roadmapGrid"></div>
+      </section>
+
+      <section class="section" id="status">
+        <div class="section-heading">
+          <p class="eyebrow">Operating view</p>
+          <h2>What needs attention</h2>
+        </div>
+        <div class="status-board" id="statusBoard"></div>
+      </section>
+    </main>
+
+    <div class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer-backdrop" data-close></div>
+      <article class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+        <button class="drawer-close" data-close aria-label="Close product detail">×</button>
+        <div id="drawerContent"></div>
+      </article>
+    </div>
+
+    <footer>
+      <p>Mandla Product Hub. Built to browse the products, not just talk about them.</p>
+      <p>Updated 14 May 2026.</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

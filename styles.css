@@ -1,0 +1,523 @@
+:root {
+  color-scheme: light;
+  --ink: #121212;
+  --muted: #666056;
+  --soft: #f5efe5;
+  --paper: #fffaf2;
+  --line: rgba(18, 18, 18, 0.13);
+  --panel: rgba(255, 250, 242, 0.84);
+  --shadow: 0 24px 80px rgba(40, 30, 18, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(234, 88, 12, 0.11), transparent 28rem),
+    radial-gradient(circle at 85% 12%, rgba(14, 165, 233, 0.12), transparent 30rem),
+    linear-gradient(180deg, var(--soft), #f9f3e9);
+  color: var(--ink);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.topbar,
+main,
+footer {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 78px;
+}
+
+.brand,
+.topbar nav,
+.hero-actions,
+.product-actions,
+.drawer-actions,
+.filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.brand span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 900;
+}
+
+.topbar nav a {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(330px, 0.55fr);
+  gap: 28px;
+  align-items: center;
+  min-height: calc(100vh - 78px);
+  padding: 58px 0;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 900px;
+  margin-bottom: 22px;
+  font-size: clamp(54px, 8vw, 112px);
+  line-height: 0.9;
+  letter-spacing: 0;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: clamp(36px, 5vw, 72px);
+  line-height: 0.96;
+}
+
+.hero p,
+.section-heading p,
+.product-body p,
+.roadmap-card p,
+.status-row p,
+.drawer-lede,
+.detail-grid span {
+  color: #484238;
+  line-height: 1.6;
+}
+
+.hero > div > p {
+  max-width: 720px;
+  font-size: clamp(18px, 1.7vw, 22px);
+}
+
+.button,
+.product-actions a,
+.product-actions button,
+.drawer-actions a,
+.filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.5);
+  padding: 0 16px;
+  color: var(--ink);
+  cursor: pointer;
+  font-weight: 850;
+}
+
+.primary,
+.product-actions button,
+.drawer-actions a:first-child,
+.filter.active {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.hero-console,
+.product-card,
+.roadmap-card,
+.status-row,
+.detail-grid article {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.hero-console {
+  overflow: hidden;
+  background: #171717;
+  color: var(--paper);
+}
+
+.console-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 13px 14px;
+}
+
+.console-header span {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #ef4444;
+}
+
+.console-header span:nth-child(2) {
+  background: #f59e0b;
+}
+
+.console-header span:nth-child(3) {
+  background: #22c55e;
+}
+
+.console-header strong {
+  margin-left: auto;
+  color: rgba(255, 250, 242, 0.72);
+  font-size: 12px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 16px;
+}
+
+.stat-grid article {
+  min-height: 118px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 16px;
+}
+
+.stat-grid strong {
+  display: block;
+  font-size: 42px;
+}
+
+.stat-grid span {
+  color: rgba(255, 250, 242, 0.72);
+}
+
+.section {
+  padding: 64px 0;
+}
+
+.section-heading {
+  max-width: 850px;
+  margin-bottom: 24px;
+}
+
+.filters {
+  margin-bottom: 18px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  display: grid;
+  grid-template-rows: 230px 1fr;
+  overflow: hidden;
+}
+
+.product-visual {
+  display: grid;
+  align-content: end;
+  padding: 22px;
+  background:
+    radial-gradient(circle at 12% 8%, color-mix(in srgb, var(--accent), transparent 45%), transparent 18rem),
+    linear-gradient(145deg, #24211d, #111);
+  color: var(--paper);
+}
+
+.product-visual span {
+  color: color-mix(in srgb, var(--accent), white 44%);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.product-visual strong {
+  display: block;
+  margin: 10px 0;
+  font-size: 44px;
+  line-height: 0.92;
+}
+
+.product-visual p {
+  margin: 0;
+  color: rgba(255, 250, 242, 0.72);
+}
+
+.product-body {
+  display: grid;
+  gap: 14px;
+  padding: 22px;
+}
+
+.card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.pill {
+  border: 1px solid var(--line);
+  padding: 7px 10px;
+  background: rgba(255, 255, 255, 0.56);
+}
+
+.pill.live {
+  color: #15803d;
+}
+
+.pill.active,
+.pill.planned {
+  color: #075985;
+}
+
+.pill.needs-attention {
+  color: #be123c;
+}
+
+.product-body h3 {
+  margin: 0;
+  font-size: 34px;
+}
+
+.roadmap-section {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.roadmap-card {
+  min-height: 260px;
+  padding: 22px;
+}
+
+.roadmap-card > span {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 900;
+}
+
+.roadmap-card h3 {
+  font-size: 28px;
+}
+
+.roadmap-card strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.status-board {
+  display: grid;
+  gap: 12px;
+}
+
+.status-row {
+  display: grid;
+  grid-template-columns: 14px 190px 1fr;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 18px;
+  border: 1px solid var(--line);
+  text-align: left;
+  cursor: pointer;
+}
+
+.status-row > span {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.status-row p {
+  margin: 0;
+}
+
+.drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: none;
+}
+
+.drawer[aria-hidden="false"] {
+  display: block;
+}
+
+.drawer-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 18, 18, 0.58);
+  backdrop-filter: blur(10px);
+}
+
+.drawer-panel {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  bottom: 16px;
+  width: min(760px, calc(100% - 32px));
+  overflow: auto;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: clamp(22px, 3vw, 34px);
+}
+
+.drawer-close {
+  float: right;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  background: var(--ink);
+  color: var(--paper);
+  cursor: pointer;
+  font-size: 28px;
+}
+
+.drawer-title h2 {
+  margin-bottom: 10px;
+}
+
+.drawer-title .pill {
+  border-color: color-mix(in srgb, var(--accent), black 10%);
+  color: var(--accent);
+}
+
+.drawer-lede {
+  max-width: 640px;
+  font-size: 20px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.detail-grid article {
+  padding: 16px;
+}
+
+.detail-grid strong,
+.detail-grid span {
+  display: block;
+}
+
+.detail-grid strong {
+  margin-bottom: 8px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  padding: 26px 0 44px;
+  color: var(--muted);
+}
+
+body.drawer-open {
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .topbar nav {
+    display: none;
+  }
+
+  .hero,
+  .product-grid,
+  .roadmap-grid,
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 38px;
+  }
+
+  .status-row {
+    grid-template-columns: 14px 1fr;
+  }
+
+  .status-row p {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 560px) {
+  .topbar,
+  main,
+  footer {
+    width: min(100% - 24px, 1180px);
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-visual strong {
+    font-size: 36px;
+  }
+}
