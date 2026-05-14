@@ -306,6 +306,22 @@ h2 {
   background: rgba(255, 255, 255, 0.56);
 }
 
+.pill.foundation {
+  color: #334155;
+}
+
+.pill.build-now {
+  color: #111827;
+}
+
+.pill.phase {
+  color: #075985;
+}
+
+.pill.safeguard {
+  color: #15803d;
+}
+
 .pill.live {
   color: #15803d;
 }

@@ -10,10 +10,10 @@ for (const file of files) {
 }
 
 const app = readFileSync(new URL("../app.js", import.meta.url), "utf8");
-for (const product of ["CentreConnect", "JobeProperties", "CORTEX", "Where2", "CallCue", "ProfilePilot"]) {
+for (const product of ["Core Engine", "ProfilePilot", "Messaging", "Relationship Memory", "Analytics Studio", "Lead Export"]) {
   if (!app.includes(product)) {
-    throw new Error(`Missing product: ${product}`);
+    throw new Error(`Missing LinkedIn extension module: ${product}`);
   }
 }
 
-console.log("Product hub static build check passed.");
+console.log("LinkedIn Extensions hub static build check passed.");

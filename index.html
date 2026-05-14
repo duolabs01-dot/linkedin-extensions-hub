@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Mandla Product Hub</title>
+    <title>LinkedIn Extensions Hub</title>
     <meta
       name="description"
-      content="A public product hub for Mandlenkosi Ngwenya's shipped, active, and planned products."
+      content="A focused hub for the LinkedIn Chrome extension product family: ProfilePilot, Messaging, Relationship Memory, Analytics, Lead Export, and Compliance."
     />
-    <meta property="og:title" content="Mandla Product Hub" />
+    <meta property="og:title" content="LinkedIn Extensions Hub" />
     <meta
       property="og:description"
-      content="Browse live products, GitHub repositories, Vercel deployments, and future product bets."
+      content="Browse the LinkedIn extension product roadmap, modules, phases, and build status."
     />
     <meta name="theme-color" content="#111111" />
     <link rel="stylesheet" href="./styles.css" />
@@ -20,7 +20,7 @@
     <header class="topbar">
       <a class="brand" href="#top">
         <span>MH</span>
-        <strong>Mandla Product Hub</strong>
+        <strong>LinkedIn Extensions Hub</strong>
       </a>
       <nav aria-label="Primary navigation">
         <a href="#products">Products</a>
@@ -32,12 +32,12 @@
     <main id="top">
       <section class="hero">
         <div>
-          <p class="eyebrow">A product shelf for everything built, shipped, or becoming real.</p>
-          <h1>One place to check the actual products.</h1>
+          <p class="eyebrow">One product family. One shared AI engine. Multiple extension surfaces.</p>
+          <h1>ProfilePilot and the LinkedIn extension roadmap.</h1>
           <p>
-            Live deployments, GitHub links, product status, and next actions across the current
-            product ecosystem: civic SaaS, property operations, AI memory, discovery, sales tooling,
-            and the ProfilePilot LinkedIn extension roadmap.
+            A focused workspace for the LinkedIn Chrome extensions we are building: the core engine,
+            ProfilePilot MVP, messaging, relationship memory, analytics, lead export, future SKUs,
+            and trust guardrails.
           </p>
           <div class="hero-actions">
             <a class="button primary" href="#products">Browse products</a>
@@ -47,7 +47,7 @@
         <aside class="hero-console">
           <div class="console-header">
             <span></span><span></span><span></span>
-            <strong>Product registry</strong>
+            <strong>Extension registry</strong>
           </div>
           <div id="heroStats" class="stat-grid"></div>
         </aside>
@@ -55,16 +55,17 @@
 
       <section class="section" id="products">
         <div class="section-heading">
-          <p class="eyebrow">Product registry</p>
-          <h2>Current products</h2>
-          <p>Open the live product, inspect the repo, or read what each one is for.</p>
+          <p class="eyebrow">Extension modules</p>
+          <h2>What we are building</h2>
+          <p>Each card is a module or SKU in the LinkedIn extension product family.</p>
         </div>
         <div class="filters" role="group" aria-label="Product filters">
           <button class="filter active" data-filter="all">All</button>
-          <button class="filter" data-filter="live">Live</button>
-          <button class="filter" data-filter="active">Active</button>
+          <button class="filter" data-filter="foundation">Foundation</button>
+          <button class="filter" data-filter="build-now">Build now</button>
+          <button class="filter" data-filter="phase">Phases</button>
           <button class="filter" data-filter="planned">Planned</button>
-          <button class="filter" data-filter="needs-attention">Needs attention</button>
+          <button class="filter" data-filter="safeguard">Safeguard</button>
         </div>
         <div class="product-grid" id="productGrid"></div>
       </section>
@@ -72,10 +73,10 @@
       <section class="section roadmap-section" id="roadmap">
         <div class="section-heading">
           <p class="eyebrow">Roadmap</p>
-          <h2>What gets built next</h2>
+          <h2>Execution order</h2>
           <p>
-            The next major product arc is ProfilePilot: one LinkedIn AI engine that becomes a
-            suite over time.
+            Start with instant profile scoring, then layer messaging, memory, analytics, lead export,
+            and future SKUs when the data and audience are ready.
           </p>
         </div>
         <div class="roadmap-grid" id="roadmapGrid"></div>
@@ -84,7 +85,7 @@
       <section class="section" id="status">
         <div class="section-heading">
           <p class="eyebrow">Operating view</p>
-          <h2>What needs attention</h2>
+          <h2>Current focus</h2>
         </div>
         <div class="status-board" id="statusBoard"></div>
       </section>
@@ -99,7 +100,7 @@
     </div>
 
     <footer>
-      <p>Mandla Product Hub. Built to browse the products, not just talk about them.</p>
+      <p>LinkedIn Extensions Hub. Built to track the extension products, not the whole portfolio.</p>
       <p>Updated 14 May 2026.</p>
     </footer>
 

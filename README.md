@@ -1,20 +1,25 @@
-# Mandla Product Hub
+# LinkedIn Extensions Hub
 
-A public product hub for browsing Mandlenkosi Ngwenya's active and future products.
+A focused hub for browsing the LinkedIn extension product family.
 
-The hub is different from the portfolio:
+The hub is focused on one product arc:
 
-- Portfolio: explains the builder and the case studies.
-- Product Hub: acts as a product shelf, with live links, repository links, status, and roadmap visibility.
-
-## Products Included
-
-- CentreConnect
-- JobeProperties
-- CORTEX
-- Where2
-- CallCue
+- Core Engine
 - ProfilePilot
+- Messaging
+- Relationship Memory
+- Analytics Studio
+- Lead Export
+- Future SKUs
+- Trust and Compliance
+
+## Local Source
+
+The planning files live in:
+
+```txt
+C:\Users\THEMBA\Downloads\LinkedIn Extensions
+```
 
 ## Local Preview
 
